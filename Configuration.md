@@ -30,12 +30,12 @@
 ### `anvilDisabledEnchantments`
 **Type:** `List of enchantments`  
 **Default:** `[]`  
-**Description:** See [[tableDisabledEnchantments|#tableDisabledEnchantments]] - same, but applies only to anvil operations.
+**Description:** See [[tableDisabledEnchantments|Configuration#tableDisabledEnchantments]] - same, but applies only to anvil operations.
 
 ### `anvilEnchantmentConflicts`
 **Type:** `Map of enchantments to lists of enchantments`  
 **Default:** `silk_touch: [ fortune ]`  
-**Description:** See [[tableEnchantmentConflicts|#tableEnchantmentConflicts]] - same, but applies only to anvil operations.
+**Description:** See [[tableEnchantmentConflicts|Configuration#tableEnchantmentConflicts]] - same, but applies only to anvil operations.
 
 ### `anvilEnchantmentMax`
 **Type:** `Map of enchantments to integers`  
@@ -46,7 +46,7 @@
 ### `fortuneListIsBlacklist`
 **Type:** `boolean`  
 **Default:** `true`  
-**Description:** Configure whether [[fortuneList|#fortunelist]] is a blacklist or a whitelist  
+**Description:** Configure whether [[fortuneList|Configuration#fortunelist]] is a blacklist or a whitelist  
 
 ### `fortuneList`
 **Type:** `list`  
