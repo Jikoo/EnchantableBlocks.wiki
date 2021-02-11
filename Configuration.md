@@ -50,5 +50,5 @@
 
 ### `fortuneList`
 **Type:** `list`  
-**Default:** `[ WET_SPONGE, STONE_BRICKS ]`  
-**Description:** A list of [materials](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) to treat specially when applying fortune.
+**Default:** `[ wet_sponge, stone_bricks ]`  
+**Description:** A list of materials to treat specially when applying fortune. Materials can be specified via a namespaced key (`minecraft:gold_ore`), assumed namespace key (`gold_ore`) or a [Bukkit material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) name (`GOLD_ORE`).
