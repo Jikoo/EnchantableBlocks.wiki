@@ -4,7 +4,7 @@ Furnaces, Blast Furnaces, and Smokers are all enchantable. Campfires, being infi
 
 ### Efficiency
 Efficiency increases the speed at which smelting operations complete. Due to the fact that the furnace's operation is sped up, fuel also lasts a shorter amount of time.  
-Formula: `smelt time (seconds) = 20 / (level + 2)`
+Formula: `cook time = base time * (1 + level / (2 + |level|))`
 
 |Enchantment Level|Seconds Per Smelt|
 |-----------------|-----------------|
@@ -17,14 +17,14 @@ Formula: `smelt time (seconds) = 20 / (level + 2)`
 
 ### Unbreaking
 Unbreaking increases the duration that [fuel](https://minecraft.gamepedia.com/Smelting#Fuel) lasts.  
-Formula: `burn duration = base duration * (1 + (level / 5))`
+Formula: `burn duration = base duration * (1 + level / (3 + |level|))`
 
 |Enchantment Level|Coal Burn Seconds|Blaze Rod Burn Seconds|Lava Bucket Burn Seconds|
 |-----------------|-----------------|----------------------|------------------------|
 |0|80|120|1000|
-|1|96|144|1200|
+|1|100|150|1250|
 |2|112|168|1400|
-|3|128|192|1600|
+|3|120|180|1500|
 
 ### Fortune
 Fortune adds a chance of increased results.  
