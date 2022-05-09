@@ -15,7 +15,7 @@
 ### `tableEnchantability`
 **Type:** `Enchantability`  
 **Default:** Block makeup dependent - likely `STONE` or `WOOD`  
-**Description:** A representation of how easily enchantable an object is. Possible values can be found [here](https://github.com/Jikoo/PlanarEnchanting/blob/47d30b9e9526727c8f9b9511f301effd43a3f007/src/main/java/com/github/jikoo/planarenchanting/table/Enchantability.java#L23-L35). Value can also be specified by integer, minimim 1. Note that excessively high enchantability can actually reduce the number of enchantments available and cause calculations to take much longer.
+**Description:** A representation of how easily enchantable an object is. Possible values can be found [here](https://github.com/Jikoo/PlanarEnchanting/blob/47d30b9e9526727c8f9b9511f301effd43a3f007/src/main/java/com/github/jikoo/planarenchanting/table/Enchantability.java#L23-L35). Value can also be specified by integer, minimim `1`. Note that excessively high enchantability can actually reduce the number of enchantments available and cause calculations to take much longer. The highest vanilla value is `25` for golden armor.
 
 ### `tableDisabledEnchantments`
 **Type:** `List of enchantments`  
