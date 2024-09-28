@@ -16,7 +16,7 @@ Formula: `cook time = base time * (1 + level / (2 + |level|))`
 |5|2.9|
 
 ### Unbreaking
-Unbreaking increases the duration that [fuel](https://minecraft.gamepedia.com/Smelting#Fuel) lasts.  
+Unbreaking increases the duration that [fuel](https://minecraft.wiki/w/Smelting#Fuel) lasts.  
 Formula: `burn duration = base duration * (1 + level / (3 + |level|))`
 
 |Enchantment Level|Coal Burn Seconds|Blaze Rod Burn Seconds|Lava Bucket Burn Seconds|
